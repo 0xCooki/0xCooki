@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm Will Ridge (a.k.a. Cooki)
+**Senior Protocol Engineer | Researcher | Smart Contract Architect**
 
-<!--
-**0xCooki/0xCooki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+As a former **Engineering Team Lead at Wonderland**, I have worked alongside top-tier Web3 protocols including **Synthetix**, **Bitcorn**, and **Clearpool Finance**. I pride myself on architecting secure and gas-optimized EVM primitives using **Foundry**, with a focus on cross-chain infrastructure, multi-factored testing, and protocol security.
 
-Here are some ideas to get you started:
+I also hold advanced degrees in **Philosophy, Economics, and Mathematics**. This academic background gives me a distinct edge in protocol design, combining formal logic, incentive modeling, and rigorous technical execution.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+
+... Coming soon
+
+## Links
+* LinkedIn: [William Ridge](https://www.linkedin.com/in/william-r-137648306/)
+
+* Interactive CV: [0xcooki.github.io](https://0xcooki.github.io/)
+
+* PhD Thesis: [On The Evolution, Ontology, and Design of Retail Central Bank Digital Currencies](https://minerva-access.unimelb.edu.au/items/80934062-ba89-4481-a2d4-189bbd047ce5)
+
+* Masters Thesis: [Sacred Values and Collective Action Problems](https://bridges.monash.edu/articles/thesis/Sacred_Values_and_Collective_Action_Problems/13017722?file=24824243)
