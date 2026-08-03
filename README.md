@@ -9,12 +9,12 @@ I also hold advanced degrees in **Philosophy, Economics, and Mathematics**. This
 
 ### [Cross-Chain Governance](https://github.com/0xCooki/Cross-Chain-Governance)
 
-A multi-chain governance system that locks liquid ERC20 tokens on Ethereum and mints non-transferable voting power on Arbitrum One. The contracts leverage the **native Arbitrum bridge** (retryable tickets and L2→L1 Outbox verification), and **OpenZeppelin primitives** (e.g. Governor, ERC20Votes, and UUPS proxies).
+A multi-chain governance system that locks liquid ERC20 tokens on Ethereum and mints non-transferable voting power on Arbitrum One. The contracts leverage the **Arbitrum bridge architecture** (retryable tickets and L2→L1 Outbox verification), and **OpenZeppelin primitives** (e.g. Governor, ERC20Votes, and UUPS proxies).
 
 **Highlights**
-* **Native L1 ↔ L2 authentication**: the contracts `applyL1ToL2Alias` on inbound calls, and active Outbox `l2ToL1Sender` validation on outbound releases.
-* **Non-transferable governance**: Governance power minting/burning is gated to the Governor, with custom proposal guardrails blocking re-entrant and governance exploits.
-* **Upgradeable by design**: UUPS proxies with ERC-7201 namespaced storage across all four contracts.
+* **Native L1 ↔ L2 authentication**: inbound calls use `applyL1ToL2Alias` validation, and outbound releases are verified via `l2ToL1Sender` from the Outbox.
+* **Non-transferable governance**: Governance power minting/burning is gated to the Governor, with custom proposal guardrails blocking inflationary governance exploits.
+* **Upgradeable by design**: UUPS proxies with ERC-7201 namespaced storage across all contracts.
 * **Test surface**: Foundry unit, integration, and invariant/fuzz testing suites. Also includes CI for tests, coverage, and NatSpec.
 
 [Repository](https://github.com/0xCooki/Cross-Chain-Governance) · [Architecture & Flows](https://github.com/0xCooki/Cross-Chain-Governance#cross-chain-flows) · [CI](https://github.com/0xCooki/Cross-Chain-Governance/actions)
