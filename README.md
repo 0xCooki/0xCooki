@@ -5,9 +5,19 @@ As a former **Engineering Team Lead at Wonderland**, I have worked alongside top
 
 I also hold advanced degrees in **Philosophy, Economics, and Mathematics**. This academic background gives me a distinct edge in protocol design, combining formal logic, incentive modeling, and rigorous technical execution.
 
-## Featured Project
+## Featured Projects
 
-... Coming soon
+### [Cross-Chain Governance](https://github.com/0xCooki/Cross-Chain-Governance)
+
+A multi-chain governance system that locks liquid ERC20 tokens on Ethereum and mints non-transferable voting power on Arbitrum One. The contracts leverage the **native Arbitrum bridge** (retryable tickets and L2→L1 Outbox verification), and **OpenZeppelin primitives** (e.g. Governor, ERC20Votes, and UUPS proxies).
+
+**Highlights**
+* **Native L1 ↔ L2 authentication**: the contracts `applyL1ToL2Alias` on inbound calls, and active Outbox `l2ToL1Sender` validation on outbound releases.
+* **Non-transferable governance**: Governance power minting/burning is gated to the Governor, with custom proposal guardrails blocking re-entrant and governance exploits.
+* **Upgradeable by design**: UUPS proxies with ERC-7201 namespaced storage across all four contracts.
+* **Test surface**: Foundry unit, integration, and invariant/fuzz testing suites. Also includes CI for tests, coverage, and NatSpec.
+
+[Repository](https://github.com/0xCooki/Cross-Chain-Governance) · [Architecture & Flows](https://github.com/0xCooki/Cross-Chain-Governance#cross-chain-flows) · [CI](https://github.com/0xCooki/Cross-Chain-Governance/actions)
 
 ## Links
 * LinkedIn: [William Ridge](https://www.linkedin.com/in/william-r-137648306/)
