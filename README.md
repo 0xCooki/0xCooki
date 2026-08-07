@@ -9,15 +9,15 @@ I also hold advanced degrees in **Philosophy, Economics, and Mathematics**. This
 
 ### [Cross-Chain Governance](https://github.com/0xCooki/Cross-Chain-Governance)
 
-A multi-chain governance system that locks liquid ERC20 tokens on Ethereum and mints non-transferable voting power on Arbitrum One. The contracts leverage the **Arbitrum bridge architecture** (retryable tickets and L2→L1 Outbox verification), and **OpenZeppelin primitives** (e.g. Governor, ERC20Votes, and UUPS proxies).
-
-**Highlights**
-* **Native L1 ↔ L2 authentication**: inbound calls use `applyL1ToL2Alias` validation, and outbound releases are verified via `l2ToL1Sender` from the Outbox.
-* **Non-transferable governance**: Governance power minting/burning is gated to the Governor, with custom proposal guardrails blocking inflationary governance exploits.
-* **Upgradeable by design**: UUPS proxies with ERC-7201 namespaced storage across all contracts.
-* **Test surface**: Foundry unit, integration, and invariant/fuzz testing suites. Also includes CI for tests, coverage, and NatSpec.
+A multi-chain governance system that locks liquid ERC20 tokens on Ethereum and mints non-transferable voting power on Arbitrum One. Built on the **Arbitrum bridge** (retryable tickets, L2→L1 Outbox verification) and **OpenZeppelin** Governor / ERC20Votes / UUPS, with Foundry unit, integration, invariant, and end-to-end coverage.
 
 [Repository](https://github.com/0xCooki/Cross-Chain-Governance) · [Architecture & Flows](https://github.com/0xCooki/Cross-Chain-Governance#cross-chain-flows) · [CI](https://github.com/0xCooki/Cross-Chain-Governance/actions)
+
+### [Policy Custody Signer](https://github.com/0xCooki/Policy-Custody-Signer)
+
+A TypeScript custody control plane for institutional transaction signing. Transfer intents pass through policy (limits, allowlists, roles) and a maker-checker quorum, with pluggable signers (SoftHSM/PKCS#11, mock MPC, or local keys). The plane also handles broadcasting, reconciliation, and a hash-chained audit trail.
+
+[Repository](https://github.com/0xCooki/Policy-Custody-Signer) · [Architecture & Flows](https://github.com/0xCooki/Policy-Custody-Signer#readme) · [CI](https://github.com/0xCooki/Policy-Custody-Signer/actions)
 
 ## Links
 * LinkedIn: [William Ridge](https://www.linkedin.com/in/william-r-137648306/)
