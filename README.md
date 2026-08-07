@@ -15,7 +15,7 @@ A multi-chain governance system that locks liquid ERC20 tokens on Ethereum and m
 
 ### [Policy Custody Signer](https://github.com/0xCooki/Policy-Custody-Signer)
 
-A TypeScript custody control plane for institutional transaction signing. Transfer intents pass through policy (limits, allowlists, roles) and a maker-checker quorum, with pluggable signers (SoftHSM/PKCS#11, mock MPC, or local keys). The plane also handles broadcasting, reconciliation, and a hash-chained audit trail.
+A TypeScript custody control plane for institutional transaction signing. Transfer intents pass through **policy** (limits, allowlists, roles) and a **maker-checker** quorum, with **pluggable signers** (SoftHSM/PKCS#11, mock MPC, or local keys). The plane also handles broadcasting, reconciliation, and a hash-chained audit trail.
 
 [Repository](https://github.com/0xCooki/Policy-Custody-Signer) · [Architecture & Flows](https://github.com/0xCooki/Policy-Custody-Signer#readme) · [CI](https://github.com/0xCooki/Policy-Custody-Signer/actions)
 
